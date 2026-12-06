@@ -17,10 +17,5 @@ A full-stack Airbnb Clone built using the MERN stack.
 - React
 - Node.js
 
-## Status
-
-🚧 Project is under active development.
-
-## Latest Update
-
-- Updated project on 30 July 2026.
+#Features 
+New Listings could be added and also deleted
